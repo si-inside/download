@@ -2,6 +2,17 @@
 
 > Les noms en `/` sont ici des **raccourcis de prompts personnels** : **ce ne sont pas des commandes natives officielles**. Chaque résultat dépend de la formulation du prompt et des outils disponibles dans la conversation.
 
+## Ce que ce guide contient
+
+- 146 raccourcis regroupés dans 11 catégories thématiques.
+- Sommaire cliquable pour naviguer rapidement.
+- Des commandes photo récentes : `/photostudio`, `/cinematicportrait`, `/backgroundstudio`, etc.
+- 17 exemples de prompts prêts à copier-coller.
+- Section dédiée aux formats 9:16, 16:9 et aux contraintes de présentation.
+- Guide d'utilisation et sélection des 10 commandes essentielles.
+
+Le document est compatible avec Obsidian, Notion, VS Code et GitHub.
+
 ## Mode d’emploi rapide
 
 Tape une commande suivie de son contexte, de ses contraintes et de son format. Tu peux aussi combiner plusieurs raccourcis.
