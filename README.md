@@ -1,7 +1,8 @@
 # Outils SI-INSIDE
 
 Des outils gratuits à télécharger : guides, fiches et ressources prêtes à l'emploi.
-Clique sur un outil pour l'ouvrir, puis utilise le bouton **Download raw file** (icône ⬇) de GitHub pour le récupérer.
+Chaque outil existe en **PDF** (à télécharger, lire sur téléphone ou imprimer) et en version **à lire en ligne**.
+Sur la page d'un PDF, clique sur l'icône ⬇ (*Download raw file*) en haut à droite pour l'enregistrer.
 
 > Le dossier s'enrichit au fil des vidéos : chaque nouvel outil est décrit dans la liste ci-dessous dès sa mise en ligne.
 
@@ -11,7 +12,7 @@ Clique sur un outil pour l'ouvrir, puis utilise le bouton **Download raw file** 
 
 ### 1. Bibliothèque de commandes utilitaires pour ChatGPT
 
-📄 [guide_unifie_commandes_utilitaires_chatgpt.md](guide_unifie_commandes_utilitaires_chatgpt.md)
+📕 **[Télécharger le PDF](pdf/guide_unifie_commandes_utilitaires_chatgpt.pdf)** · 📄 [Lire en ligne](guide_unifie_commandes_utilitaires_chatgpt.md)
 
 **146 raccourcis de prompts** (`/mindmap`, `/feynman`, `/infographic`, `/photostudio`, `/onepager`…) classés en 11 thèmes : apprentissage, analyse et décision, productivité, visuels, retouche photo, studio virtuel, vidéo et réseaux sociaux, développement et diagrammes, business, documents, données.
 
@@ -26,7 +27,7 @@ Clique sur un outil pour l'ouvrir, puis utilise le bouton **Download raw file** 
 
 ### 2. mTLS sur le WAF : quel certificat enregistrer ?
 
-📄 [mtls-waf-certificats-feynman.md](mtls-waf-certificats-feynman.md)
+📕 **[Télécharger le PDF](pdf/mtls-waf-certificats-feynman.pdf)** · 📄 [Lire en ligne](mtls-waf-certificats-feynman.md)
 
 Une fiche pratique pour configurer l'**authentification mutuelle TLS** sur un WAF, expliquée avec la méthode Feynman (l'analogie du poste-frontière).
 
