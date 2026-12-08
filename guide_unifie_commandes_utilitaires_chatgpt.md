@@ -1,6 +1,6 @@
 # Bibliothèque unifiée de commandes utilitaires pour ChatGPT
 
-> Les noms en `/` sont ici des **raccourcis de prompts personnels** : Chaque résultat dépend de la formulation du prompt et des outils disponibles dans la conversation.
+> Les noms en `/` sont ici des **raccourcis de prompts personnels** : chaque résultat dépend de la formulation du prompt et des outils disponibles dans la conversation.
 
 ## Ce que ce guide contient
 
